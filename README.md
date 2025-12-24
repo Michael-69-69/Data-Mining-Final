@@ -6,8 +6,8 @@ This project applies machine learning techniques to predict student academic per
 ## Team Members
 | Name | Student ID | Contribution |
 |------|------------|--------------|
-| Đỗ Hoàng Phong | [Your ID] | 50% |
-| Trần Hữu Văn | [Your ID] | 50% |
+| Đỗ Hoàng Phong | 522k0001 | 50% |
+| Trần Hữu Văn | 522k0014 | 50% |
 
 ## Instructor
 **Ph.D. Hoang Anh**
@@ -96,4 +96,5 @@ python statistic.py
 This project is for educational purposes - Machine Learning Course.
 
 ## Acknowledgments
+
 Special thanks to **Ph.D. Hoang Anh** for guidance and support throughout this project.
